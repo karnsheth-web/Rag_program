@@ -1,0 +1,5 @@
+{
+  "name": "for bucket of Credo AI Knowledge Base",
+  "description": "A RAG-powered knowledge base and chat system for Credo Planters, featuring document management and citation-backed answers.",
+  "requestFramePermissions": []
+}
